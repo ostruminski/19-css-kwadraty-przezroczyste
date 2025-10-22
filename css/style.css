@@ -1,0 +1,30 @@
+section
+{
+    width: 600px;
+    padding: 50px;
+    justify-items: center;
+    background-color: #f5f5dd;
+}
+
+div
+{
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    background-color: black;
+}
+
+.opacity75
+{
+    background-color: rgb(0 0 0 / 75%);
+}
+
+.opacity50
+{
+    background-color: rgb(0 0 0 / 50%);
+}
+
+.opacity25
+{
+    background-color: rgb(0 0 0 / 25%);
+}
